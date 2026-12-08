@@ -1,0 +1,719 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VEKA Ventures | Natural Bodycare from Ogbomoso</title>
+<meta name="description" content="Handmade shea butter, Atura balm and pure honey from Ogbomoso, Oyo State. Shop online.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<style>
+:root{
+  --forest:#1F4A2E; --forest-deep:#143520; --leaf:#4A7C59;
+  --honey:#C9962F; --honey-soft:#F3E3BC;
+  --sand:#F6F1E7; --paper:#FFFDF8; --ink:#1B241E; --muted:#5E675F; --line:#E4DCCA;
+  --ok:#1FA855; --bad:#B3361F;
+  --display:'Fraunces',Georgia,serif; --body:'DM Sans',system-ui,sans-serif;
+  --pad:clamp(16px,5vw,80px);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:120px}
+body{font-family:var(--body);background:var(--sand);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit}
+:focus-visible{outline:3px solid var(--honey);outline-offset:2px}
+h1,h2,h3{font-family:var(--display);font-weight:700;line-height:1.1;letter-spacing:-.02em}
+
+/* Moving announcement */
+.announce{background:var(--forest-deep);color:var(--honey-soft);overflow:hidden;font-size:.82rem;font-weight:700;letter-spacing:.08em;padding:10px 0}
+.track{display:flex;width:max-content;animation:scroll 32s linear infinite}
+.announce:hover .track{animation-play-state:paused}
+.grp{display:flex;flex-shrink:0}
+.grp span{white-space:nowrap;padding-right:3.5rem}
+@keyframes scroll{to{transform:translateX(-50%)}}
+
+/* Header */
+.nav{position:sticky;top:0;z-index:50;background:rgba(246,241,231,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav-in{display:flex;align-items:center;gap:18px;padding:10px var(--pad)}
+.nav-logo{height:42px;width:auto}
+.search{flex:1;max-width:560px;margin:0 auto;position:relative}
+.search input{width:100%;padding:11px 18px 11px 44px;border-radius:999px;border:1.5px solid var(--line);background:#fff;font:inherit;font-size:.95rem}
+.search i{position:absolute;left:17px;top:50%;transform:translateY(-50%);color:var(--muted)}
+.nav-links{display:flex;gap:24px;font-weight:500;font-size:.93rem}
+.nav-links a:hover{color:var(--honey)}
+.icon-btn{position:relative;display:inline-flex;align-items:center;gap:8px;background:none;border:1.5px solid var(--line);border-radius:999px;padding:9px 16px;font-weight:700;font-size:.9rem;color:var(--forest);cursor:pointer;background:#fff}
+.icon-btn:hover{border-color:var(--forest)}
+.badge{position:absolute;top:-6px;right:-4px;background:var(--honey);color:#fff;font-size:.72rem;min-width:20px;height:20px;border-radius:10px;display:grid;place-items:center;padding:0 5px}
+.acct{position:relative}
+.menu{position:absolute;right:0;top:calc(100% + 8px);background:var(--paper);border:1px solid var(--line);border-radius:14px;box-shadow:0 14px 40px rgba(0,0,0,.14);min-width:210px;padding:8px;display:none}
+.menu.open{display:block}
+.menu .who{padding:10px 12px;font-size:.85rem;color:var(--muted);border-bottom:1px solid var(--line);margin-bottom:6px;word-break:break-all}
+.menu button{display:flex;gap:10px;align-items:center;width:100%;background:none;border:0;padding:10px 12px;border-radius:9px;cursor:pointer;font-size:.93rem;text-align:left}
+.menu button:hover{background:var(--sand)}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:13px 26px;border-radius:999px;font-weight:700;font-size:.95rem;border:2px solid transparent;cursor:pointer;transition:transform .2s,background .2s,color .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn:disabled{opacity:.55;cursor:not-allowed;transform:none}
+.btn-green{background:var(--forest);color:#fff}.btn-green:hover{background:var(--forest-deep)}
+.btn-honey{background:var(--honey);color:#fff}.btn-honey:hover{background:#b0821f}
+.btn-ghost{border-color:var(--forest);color:var(--forest);background:transparent}.btn-ghost:hover{background:var(--forest);color:#fff}
+.btn-block{width:100%}
+
+/* Hero */
+.hero{background:var(--forest);color:var(--honey-soft);padding:clamp(40px,7vw,90px) var(--pad);display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(24px,5vw,70px);align-items:center;overflow:hidden}
+.hero h1{font-size:clamp(2.6rem,6.5vw,5.2rem);color:#fff}
+.hero h1 em{font-style:italic;font-weight:500;color:var(--honey)}
+.hero p{font-size:1.1rem;max-width:30em;margin:20px 0 30px;color:#DCE6D8}
+.hero .btn-ghost{border-color:var(--honey-soft);color:var(--honey-soft)}
+.hero .btn-ghost:hover{background:var(--honey-soft);color:var(--forest-deep)}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px}
+.hero-art{position:relative;aspect-ratio:1;max-width:480px;justify-self:center;width:100%}
+.hero-art::before{content:"";position:absolute;inset:6%;background:var(--honey);border-radius:48% 52% 44% 56%/52% 44% 56% 48%}
+.hero-art img{position:relative;width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 24px 30px rgba(0,0,0,.3))}
+
+.trust{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px;padding:28px var(--pad);background:var(--paper);border-bottom:1px solid var(--line)}
+.trust div{display:flex;gap:14px;align-items:flex-start}
+.trust i{font-size:1.3rem;color:var(--honey);margin-top:4px;width:26px}
+.trust h3{font-size:1rem;font-family:var(--body);letter-spacing:0}
+.trust p{font-size:.88rem;color:var(--muted)}
+
+/* Shop */
+.section{padding:clamp(48px,7vw,96px) var(--pad)}
+.shop-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px;margin-bottom:22px}
+.shop-head h2{font-size:clamp(1.9rem,4vw,2.9rem)}
+.shop-head p{color:var(--muted)}
+.tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:26px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:8px 18px;font-weight:500;font-size:.9rem;cursor:pointer}
+.chip.on{background:var(--forest);border-color:var(--forest);color:#fff}
+select.sort{padding:9px 16px;border-radius:999px;border:1.5px solid var(--line);background:#fff;font:inherit;font-size:.9rem}
+.gate{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between;background:var(--honey-soft);border:1px solid #E3CC8A;border-radius:16px;padding:16px 22px;margin-bottom:26px}
+.gate p{font-weight:500;color:#5a4a1c}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:22px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column;transition:box-shadow .2s,transform .2s}
+.card:hover{box-shadow:0 14px 34px rgba(31,74,46,.12);transform:translateY(-3px)}
+.card-img{aspect-ratio:1/.9;background:var(--honey-soft);position:relative;display:grid;place-items:center;color:var(--leaf);font-size:3rem}
+.card-img img{width:100%;height:100%;object-fit:cover}
+.chip-tag{position:absolute;top:12px;left:12px;background:var(--forest);color:#fff;font-size:.74rem;font-weight:700;padding:4px 12px;border-radius:999px}
+.chip-tag.out{background:var(--bad);left:auto;right:12px}
+.card-body{padding:18px;display:flex;flex-direction:column;flex:1}
+.cat{font-size:.74rem;text-transform:uppercase;letter-spacing:.1em;color:var(--leaf);font-weight:700}
+.card h3{font-size:1.3rem;margin:4px 0 6px}
+.card-desc{color:var(--muted);font-size:.88rem;margin-bottom:14px;flex:1;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.sizes{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px;border:0}
+.sizes label{cursor:pointer}
+.sizes input{position:absolute;opacity:0}
+.sizes span{display:block;padding:5px 12px;border:1.5px solid var(--line);border-radius:999px;font-size:.82rem;font-weight:500;background:#fff}
+.sizes input:checked+span{background:var(--forest);border-color:var(--forest);color:#fff}
+.sizes input:focus-visible+span{outline:3px solid var(--honey);outline-offset:2px}
+.price{font-family:var(--display);font-size:1.6rem;font-weight:700;color:var(--forest);margin-bottom:12px}
+.card .btn{width:100%;padding:11px}
+.locked{background:repeating-linear-gradient(135deg,var(--paper),var(--paper) 14px,#F8F2E4 14px,#F8F2E4 28px);border:2px dashed #D9C890;border-radius:20px;display:grid;place-items:center;text-align:center;padding:30px;min-height:320px}
+.locked i{font-size:2rem;color:var(--honey);margin-bottom:10px}
+.locked h3{font-size:1.4rem;margin-bottom:8px}
+.locked p{color:var(--muted);margin-bottom:18px;font-size:.92rem}
+.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:50px 0}
+
+/* Reviews / story / news / footer */
+.reviews{background:var(--paper)}
+.sec-head{max-width:36em;margin-bottom:36px}
+.sec-head h2{font-size:clamp(1.9rem,4vw,2.9rem)}
+.rev-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:20px}
+.rev{background:var(--sand);border-radius:20px;padding:26px}
+.stars{color:var(--honey);margin-bottom:12px;letter-spacing:2px}
+.rev p{margin-bottom:14px}
+.rev b{color:var(--forest)}
+.story{background:var(--forest);color:#DCE6D8;display:grid;grid-template-columns:1fr 1fr;gap:clamp(26px,6vw,80px);align-items:center}
+.story h2{font-size:clamp(1.9rem,4vw,3.2rem);color:#fff}
+.story p{font-size:1.05rem;margin-bottom:16px}
+.facts{display:grid;gap:12px}
+.fact{border:1px solid rgba(243,227,188,.3);border-radius:16px;padding:18px 22px;display:flex;gap:16px;align-items:center}
+.fact i{color:var(--honey);font-size:1.4rem;width:30px}
+.fact b{color:#fff;display:block}
+.news{background:var(--honey-soft);text-align:center}
+.news h2{font-size:clamp(1.7rem,3.6vw,2.4rem);color:var(--forest-deep)}
+.news p{margin:8px 0 24px;color:#5a4a1c}
+.news form{display:flex;gap:10px;max-width:500px;margin:0 auto}
+.news input{flex:1;min-width:0;padding:13px 20px;border-radius:999px;border:1.5px solid #D8C58E;font:inherit;background:#fff}
+.news .msg{margin-top:12px;font-weight:700;color:var(--forest)}
+footer{background:var(--forest-deep);color:#B9C7B6;padding:56px var(--pad) 24px}
+.f-grid{display:grid;grid-template-columns:1.4fr 1fr 1.4fr;gap:36px;margin-bottom:36px}
+footer h4{color:#fff;font-size:1rem;margin-bottom:14px}
+footer a,footer p{display:block;margin-bottom:9px;font-size:.93rem}
+footer a:hover{color:var(--honey)}
+footer i{color:var(--honey);width:22px}
+.f-bottom{border-top:1px solid rgba(255,255,255,.12);padding-top:20px;font-size:.84rem;text-align:center}
+
+/* Drawers */
+.overlay{position:fixed;inset:0;background:rgba(10,20,14,.5);opacity:0;pointer-events:none;transition:opacity .25s;z-index:80}
+.overlay.on{opacity:1;pointer-events:auto}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(440px,100%);background:var(--paper);z-index:90;transform:translateX(100%);transition:transform .3s;display:flex;flex-direction:column;box-shadow:-10px 0 40px rgba(0,0,0,.2)}
+.drawer.on{transform:none}
+.d-head{display:flex;justify-content:space-between;align-items:center;padding:18px 22px;border-bottom:1px solid var(--line)}
+.d-head h3{font-size:1.4rem}
+.x{background:none;border:0;font-size:1.3rem;cursor:pointer;color:var(--muted);padding:6px}
+.d-body{flex:1;overflow:auto;padding:18px 22px}
+.d-foot{padding:18px 22px;border-top:1px solid var(--line);background:#fff}
+.line-item{display:grid;grid-template-columns:68px 1fr auto;gap:14px;padding:14px 0;border-bottom:1px solid var(--line);align-items:center}
+.line-item .th{width:68px;height:68px;border-radius:12px;background:var(--honey-soft);overflow:hidden;display:grid;place-items:center;color:var(--leaf)}
+.line-item .th img{width:100%;height:100%;object-fit:cover}
+.line-item b{display:block;font-size:.95rem}
+.line-item small{color:var(--muted)}
+.qty{display:inline-flex;align-items:center;gap:4px;margin-top:6px;border:1.5px solid var(--line);border-radius:999px;background:#fff}
+.qty button{background:none;border:0;width:30px;height:30px;font-size:1rem;cursor:pointer;color:var(--forest)}
+.qty span{min-width:22px;text-align:center;font-weight:700;font-size:.9rem}
+.rm{background:none;border:0;color:var(--bad);cursor:pointer;font-size:.8rem;margin-top:6px;display:block;margin-left:auto}
+.row{display:flex;justify-content:space-between;margin-bottom:8px;font-size:.95rem}
+.row.total{font-size:1.2rem;font-weight:700;color:var(--forest);margin:12px 0 16px}
+.bar{height:8px;background:var(--line);border-radius:6px;overflow:hidden;margin:8px 0 4px}
+.bar i{display:block;height:100%;background:var(--honey);transition:width .3s}
+.free-note{font-size:.82rem;color:var(--muted);margin-bottom:12px}
+.order{border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:12px;background:#fff}
+.order .top{display:flex;justify-content:space-between;gap:8px;margin-bottom:6px}
+.status{font-size:.75rem;font-weight:700;padding:3px 11px;border-radius:999px;text-transform:capitalize;background:#eee}
+.status.pending{background:#FFF1C9;color:#8a6410}.status.confirmed{background:#DDEBFF;color:#1d4f9a}
+.status.shipped{background:#E8DDFF;color:#5530a0}.status.delivered{background:#D6F3E1;color:#14693a}.status.cancelled{background:#FBDAD3;color:var(--bad)}
+.order ul{font-size:.88rem;color:var(--muted);padding-left:18px;margin:6px 0}
+
+/* Dialogs */
+dialog{border:0;border-radius:22px;padding:0;width:min(460px,calc(100% - 28px));max-height:calc(100vh - 28px);background:var(--paper);color:var(--ink);box-shadow:0 30px 80px rgba(0,0,0,.35);margin:auto;overflow:auto}
+dialog::backdrop{background:rgba(10,20,14,.55)}
+.dlg{padding:28px}
+.dlg h3{font-size:1.7rem;margin-bottom:6px}
+.dlg .sub{color:var(--muted);font-size:.93rem;margin-bottom:20px}
+.tabs{display:flex;background:var(--sand);border-radius:999px;padding:4px;margin-bottom:18px}
+.tabs button{flex:1;border:0;background:none;padding:9px;border-radius:999px;font-weight:700;cursor:pointer;color:var(--muted)}
+.tabs button.on{background:#fff;color:var(--forest);box-shadow:0 2px 8px rgba(0,0,0,.08)}
+.field{margin-bottom:14px}
+.field label{display:block;font-size:.85rem;font-weight:700;margin-bottom:5px}
+.field input,.field select,.field textarea{width:100%;padding:12px 14px;border-radius:12px;border:1.5px solid var(--line);font:inherit;background:#fff}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--forest);outline:none}
+.err{color:var(--bad);font-size:.87rem;min-height:1.2em;margin-bottom:10px;font-weight:500}
+.or{text-align:center;color:var(--muted);font-size:.82rem;margin:14px 0;position:relative}
+.or::before,.or::after{content:"";position:absolute;top:50%;width:38%;height:1px;background:var(--line)}
+.or::before{left:0}.or::after{right:0}
+.link{background:none;border:0;color:var(--forest);font-weight:700;cursor:pointer;text-decoration:underline;font-size:.88rem}
+.pay{display:grid;gap:8px}
+.pay label{display:flex;gap:10px;align-items:center;border:1.5px solid var(--line);border-radius:12px;padding:11px 14px;cursor:pointer;background:#fff;font-size:.93rem}
+.pay input{accent-color:var(--forest)}
+.success{text-align:center}
+.success .tick{width:70px;height:70px;border-radius:50%;background:var(--ok);color:#fff;display:grid;place-items:center;font-size:2rem;margin:0 auto 16px}
+.code{display:inline-block;background:var(--sand);padding:8px 18px;border-radius:10px;font-weight:700;letter-spacing:.08em;margin:12px 0 20px}
+
+.toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,30px);background:var(--forest-deep);color:#fff;padding:12px 22px;border-radius:999px;font-size:.92rem;opacity:0;pointer-events:none;transition:.3s;z-index:200;max-width:calc(100% - 30px)}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+
+@media(max-width:860px){
+  .hero,.story{grid-template-columns:1fr}
+  .hero-art{max-width:340px}
+  .f-grid{grid-template-columns:1fr}
+  .nav-links{display:none}
+  .nav-in{flex-wrap:wrap}
+  .search{order:5;flex-basis:100%;max-width:none}
+  .nav-in .logo{margin-right:auto}
+  .icon-btn .lbl{display:none}
+  .news form{flex-direction:column}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.track{animation:none}.btn,.drawer,.overlay{transition:none}}
+</style>
+</head>
+<body>
+
+<div class="announce" aria-label="Announcement">
+  <div class="track">
+    <div class="grp"><span>✦ FREE DELIVERY IN OGBOMOSO ON ORDERS OVER ₦5,000 ✦ 100% NATURAL INGREDIENTS ✦ BODY CREAMS YOU'D LOVE ✦</span><span>✦ FREE DELIVERY IN OGBOMOSO ON ORDERS OVER ₦5,000 ✦ 100% NATURAL INGREDIENTS ✦ BODY CREAMS YOU'D LOVE ✦</span></div>
+    <div class="grp" aria-hidden="true"><span>✦ FREE DELIVERY IN OGBOMOSO ON ORDERS OVER ₦5,000 ✦ 100% NATURAL INGREDIENTS ✦ BODY CREAMS YOU'D LOVE ✦</span><span>✦ FREE DELIVERY IN OGBOMOSO ON ORDERS OVER ₦5,000 ✦ 100% NATURAL INGREDIENTS ✦ BODY CREAMS YOU'D LOVE ✦</span></div>
+  </div>
+</div>
+
+<header class="nav">
+  <div class="nav-in">
+    <a class="logo" href="#top" aria-label="VEKA Ventures home"><img class="nav-logo" src="https://res.cloudinary.com/tteh52qo/image/upload/v1794428293/vekalogobgless.png" alt="VEKA Ventures"></a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="#shop">Shop</a><a href="#reviews">Reviews</a><a href="#story">Our story</a><a href="#contact">Contact</a>
+    </nav>
+    <div class="search"><i class="fas fa-search"></i><input id="q" type="search" placeholder="Search shea butter, honey, balm…" aria-label="Search products"></div>
+    <div class="acct">
+      <button class="icon-btn" id="acctBtn" data-act="acct"><i class="far fa-user"></i><span class="lbl" id="acctLbl">Sign in</span></button>
+      <div class="menu" id="acctMenu">
+        <div class="who" id="who"></div>
+        <button data-act="orders"><i class="fas fa-box"></i> My orders</button>
+        <button data-act="logout"><i class="fas fa-right-from-bracket"></i> Sign out</button>
+      </div>
+    </div>
+    <button class="icon-btn" data-act="cart" aria-label="Open cart"><i class="fas fa-bag-shopping"></i><span class="lbl">Cart</span><span class="badge" id="cartCount">0</span></button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div>
+      <h1>Body creams you’d <em>love.</em></h1>
+      <p>Natural shea butter, healing balm and pure honey, made in small batches in Ogbomoso for your everyday life.</p>
+      <div class="hero-cta">
+        <a class="btn btn-honey" href="#shop"><i class="fas fa-bag-shopping"></i> Shop now</a>
+        <button class="btn btn-ghost" data-act="auth">Create account</button>
+      </div>
+    </div>
+    <div class="hero-art"><img src="https://res.cloudinary.com/tteh52qo/image/upload/v1794936439/genshea.png" alt="VEKA Sheabutter jar"></div>
+  </section>
+
+  <section class="trust" aria-label="Why VEKA">
+    <div><i class="fas fa-leaf"></i><span><h3>100% natural</h3><p>Pure ingredients, nothing harsh added.</p></span></div>
+    <div><i class="fas fa-hands"></i><span><h3>Handmade with care</h3><p>Small batches, so every jar is fresh.</p></span></div>
+    <div><i class="fas fa-truck"></i><span><h3>Fast delivery</h3><p>Within Ogbomoso and across Nigeria.</p></span></div>
+    <div><i class="fas fa-lock"></i><span><h3>Secure account</h3><p>Sign in to track every order.</p></span></div>
+  </section>
+
+  <section class="section" id="shop">
+    <div class="shop-head">
+      <div><h2>Shop the collection</h2><p id="countTxt"></p></div>
+    </div>
+    <div id="gate" class="gate" hidden>
+      <p><i class="fas fa-star" style="color:var(--honey)"></i> You’re seeing our top 5 products. Sign in to unlock the full catalog and place orders.</p>
+      <button class="btn btn-green" data-act="auth">Sign in / Sign up</button>
+    </div>
+    <div class="tools">
+      <div class="chips" id="chips"></div>
+      <select class="sort" id="sort" aria-label="Sort products">
+        <option value="rank">Featured</option>
+        <option value="low">Price: low to high</option>
+        <option value="high">Price: high to low</option>
+        <option value="az">Name: A–Z</option>
+      </select>
+    </div>
+    <div class="grid" id="products"></div>
+  </section>
+
+  <section class="section reviews" id="reviews">
+    <div class="sec-head"><h2>What customers say</h2></div>
+    <div class="rev-grid">
+      <article class="rev"><div class="stars" aria-label="5 out of 5 stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div><p>“The VEKA Sheabutter is amazing! My skin has never felt this soft. The 100ml container lasts a long time. Highly recommend.”</p><b>Adebimpe O.</b></article>
+      <article class="rev"><div class="stars" aria-label="5 out of 5 stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div><p>“I bought the Atura Balm for my aching knee and it works wonders. It’s my new favorite thing in my bag.”</p><b>Chioma E.</b></article>
+      <article class="rev"><div class="stars" aria-label="4.5 out of 5 stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i></div><p>“The honey is very pure and sweet. I ordered the 1 litre and delivery to Ibadan was fast. I will buy again.”</p><b>Tunde A.</b></article>
+    </div>
+  </section>
+
+  <section class="section story" id="story">
+    <div>
+      <h2>Rooted in Ogbomoso</h2>
+      <p style="margin-top:20px">VEKA Ventures is a bodycare company based in the heart of Ogbomoso, Oyo State. We believe self-care shouldn’t be complicated.</p>
+      <p>We craft natural body creams and products to nourish your skin and make you feel better every day. When you choose VEKA, you choose a small local business that cares.</p>
+    </div>
+    <div class="facts">
+      <div class="fact"><i class="fas fa-seedling"></i><span><b>Natural ingredients</b>Earthy, simple and skin-friendly</span></div>
+      <div class="fact"><i class="fas fa-map-marker-alt"></i><span><b>Made in Ogbomoso</b>Oyo State, Nigeria</span></div>
+      <div class="fact"><i class="fas fa-box-open"></i><span><b>Track your orders</b>Sign in anytime to see your order status</span></div>
+    </div>
+  </section>
+
+  <section class="section news">
+    <h2>Join the VEKA family</h2>
+    <p>Get special offers, giveaways and deals before anyone else.</p>
+    <form id="news-form">
+      <input type="email" placeholder="Your email address" aria-label="Email address" required>
+      <button class="btn btn-green" type="submit">Subscribe</button>
+    </form>
+    <div class="msg" id="news-msg" role="status"></div>
+  </section>
+</main>
+
+<footer id="contact">
+  <div class="f-grid">
+    <div><h4>VEKA Ventures</h4><p>Body creams you’d love. Made with care in Ogbomoso, Oyo State, Nigeria.</p></div>
+    <div><h4>Explore</h4><a href="#shop">Shop</a><a href="#reviews">Reviews</a><a href="#story">Our story</a></div>
+    <div>
+      <h4>Get in touch</h4>
+      <a href="https://wa.me/2347069687689" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i>+234 706 968 7689</a>
+      <a href="https://instagram.com/alagbe_oluwakemi_bidemi" target="_blank" rel="noopener"><i class="fab fa-instagram"></i>@alagbe_oluwakemi_bidemi</a>
+      <a href="mailto:Bidemikemi2525@gmail.com"><i class="fas fa-envelope"></i>Bidemikemi2525@gmail.com</a>
+      <p><i class="fas fa-map-marker-alt"></i>Ogbomoso, Oyo State</p>
+    </div>
+  </div>
+  <div class="f-bottom">© 2026 VEKA Ventures. All rights reserved.</div>
+</footer>
+
+<!-- Cart drawer -->
+<div class="overlay" id="ov"></div>
+<aside class="drawer" id="cartD" aria-label="Cart">
+  <div class="d-head"><h3>Your cart</h3><button class="x" data-act="close" aria-label="Close"><i class="fas fa-xmark"></i></button></div>
+  <div class="d-body" id="cartBody"></div>
+  <div class="d-foot" id="cartFoot"></div>
+</aside>
+<aside class="drawer" id="ordD" aria-label="My orders">
+  <div class="d-head"><h3>My orders</h3><button class="x" data-act="close" aria-label="Close"><i class="fas fa-xmark"></i></button></div>
+  <div class="d-body" id="ordBody"></div>
+</aside>
+
+<!-- Auth dialog -->
+<dialog id="authDlg">
+  <div class="dlg">
+    <h3 id="authTitle">Welcome back</h3>
+    <p class="sub" id="authSub">Sign in to add items to your cart and place orders.</p>
+    <div class="tabs"><button class="on" data-tab="in">Sign in</button><button data-tab="up">Create account</button></div>
+    <button class="btn btn-ghost btn-block" id="googleBtn" type="button"><i class="fab fa-google"></i> Continue with Google</button>
+    <div class="or">or use email</div>
+    <form id="authForm" novalidate>
+      <div class="field" id="nameF" hidden><label for="aName">Full name</label><input id="aName" autocomplete="name"></div>
+      <div class="field"><label for="aEmail">Email</label><input id="aEmail" type="email" autocomplete="email" required></div>
+      <div class="field"><label for="aPass">Password</label><input id="aPass" type="password" autocomplete="current-password" minlength="6" required></div>
+      <div class="err" id="authErr" role="alert"></div>
+      <button class="btn btn-green btn-block" id="authGo" type="submit">Sign in</button>
+      <p style="text-align:center;margin-top:12px"><button type="button" class="link" id="forgot">Forgot password?</button> · <button type="button" class="link" id="authClose">Cancel</button></p>
+    </form>
+  </div>
+</dialog>
+
+<!-- Checkout dialog -->
+<dialog id="coDlg">
+  <form class="dlg" id="coForm">
+    <h3>Checkout</h3>
+    <p class="sub">Tell us where to deliver. This is a demo, no real payment is taken.</p>
+    <div class="field"><label for="cName">Full name</label><input id="cName" required></div>
+    <div class="field"><label for="cPhone">Phone number</label><input id="cPhone" type="tel" required placeholder="0706 968 7689"></div>
+    <div class="field"><label for="cCity">Delivery area</label>
+      <select id="cCity"><option value="Ogbomoso">Ogbomoso</option><option value="Other">Other city in Nigeria</option></select></div>
+    <div class="field"><label for="cAddr">Delivery address</label><textarea id="cAddr" rows="2" required></textarea></div>
+    <div class="field"><label>Payment</label>
+      <div class="pay">
+        <label><input type="radio" name="pay" value="Pay on delivery" checked> <i class="fas fa-hand-holding-dollar"></i> Pay on delivery</label>
+        <label><input type="radio" name="pay" value="Bank transfer (demo)"> <i class="fas fa-building-columns"></i> Bank transfer (demo)</label>
+        <label><input type="radio" name="pay" value="Card (demo)"> <i class="far fa-credit-card"></i> Card (demo)</label>
+      </div></div>
+    <div id="coSum" style="background:var(--sand);border-radius:12px;padding:14px;margin-bottom:12px"></div>
+    <div class="err" id="coErr" role="alert"></div>
+    <button class="btn btn-green btn-block" id="coGo" type="submit">Place order</button>
+    <p style="text-align:center;margin-top:12px"><button type="button" class="link" id="coCancel">Back to cart</button></p>
+  </form>
+</dialog>
+
+<!-- Success dialog -->
+<dialog id="okDlg">
+  <div class="dlg success">
+    <div class="tick"><i class="fas fa-check"></i></div>
+    <h3>Order placed!</h3>
+    <p class="sub">Thank you. We’ll confirm your order shortly.</p>
+    <div class="code" id="okCode"></div>
+    <div style="display:grid;gap:10px"><button class="btn btn-green" id="okOrders">View my orders</button><button class="btn btn-ghost" id="okClose">Keep shopping</button></div>
+  </div>
+</dialog>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script type="module">
+import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+import { getAnalytics, isSupported } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-analytics.js";
+import { getAuth, onAuthStateChanged, createUserWithEmailAndPassword, signInWithEmailAndPassword, signInWithPopup, GoogleAuthProvider, signOut, updateProfile, sendPasswordResetEmail } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
+import { getDatabase, ref, onValue, push, set, serverTimestamp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-database.js";
+
+const firebaseConfig = {
+  apiKey: "AIzaSyCxYFdx14JkViSylnzRtLW9XM3_9DaEz8Y",
+  authDomain: "veka-ventures-2ee3f.firebaseapp.com",
+  databaseURL: "https://veka-ventures-2ee3f-default-rtdb.europe-west1.firebasedatabase.app",
+  projectId: "veka-ventures-2ee3f",
+  storageBucket: "veka-ventures-2ee3f.firebasestorage.app",
+  messagingSenderId: "369786214439",
+  appId: "1:369786214439:web:a75713f859ca4ae1829602",
+  measurementId: "G-NGEW3109QJ"
+};
+const app = initializeApp(firebaseConfig);
+isSupported().then(ok => { if (ok) getAnalytics(app); }).catch(() => {});
+const auth = getAuth(app);
+const db = getDatabase(app);
+const withTimeout = (p, ms = 15000) => Promise.race([p, new Promise((_, rej) => setTimeout(() => rej({ code: "timeout" }), ms))]);
+const ON_FILE = location.protocol === "file:";
+
+/* ---------- helpers ---------- */
+const $ = (s, r = document) => r.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const naira = n => "₦" + Number(n).toLocaleString("en-NG");
+const FREE_OVER = 5000;
+let toastT;
+function toast(msg){ const t = $("#toast"); t.textContent = msg; t.classList.add("on"); clearTimeout(toastT); toastT = setTimeout(() => t.classList.remove("on"), 2600); }
+
+/* Fallback products if the database is empty or unreachable */
+const DEMO = [
+  {id:"d1", name:"VEKA Sheabutter", category:"Shea butter", tag:"Bestseller", rank:1, img:"https://res.cloudinary.com/tteh52qo/image/upload/v1794936439/genshea.png", desc:"Pure, deep hydration for your skin. Sourced naturally to keep you glowing all day.", sizes:[{label:"15ml",price:200},{label:"70ml",price:500},{label:"100ml",price:700}]},
+  {id:"d2", name:"VEKA Atura Balm", category:"Balm", tag:"Healing", rank:2, img:"https://res.cloudinary.com/tteh52qo/image/upload/v1794093238/shea4.jpg", desc:"A multi-purpose hot menthol balm for cold seasons, body aches, rough patches and soothing skin.", sizes:[{label:"60ml",price:800}]},
+  {id:"d3", name:"VEKA Honey", category:"Honey", tag:"100% pure", rank:3, img:"https://res.cloudinary.com/tteh52qo/image/upload/v1794937039/honeys.png", desc:"Pure, golden goodness for daily wellness, your beauty routine, or sweetening your tea.", sizes:[{label:"33cl",price:3500},{label:"50cl",price:4500},{label:"1 litre",price:8000},{label:"5 litres",price:30000},{label:"25 litres",price:120000}]},
+  {id:"d4", name:"VEKA Shea Lip Balm", category:"Balm", tag:"New", rank:4, img:"", desc:"Soft, nourishing lip care made with raw shea butter. Sample product.", sizes:[{label:"10g",price:500}]},
+  {id:"d5", name:"VEKA Black Soap", category:"Soap", tag:"", rank:5, img:"", desc:"Traditional African black soap for a deep, gentle cleanse. Sample product.", sizes:[{label:"200g",price:1200}]},
+  {id:"d6", name:"VEKA Coconut Oil", category:"Oils", tag:"", rank:6, img:"", desc:"Cold-pressed coconut oil for skin and hair. Sample product.", sizes:[{label:"250ml",price:2500}]}
+];
+
+/* ---------- state ---------- */
+let user = null, products = [], cat = "All", term = "", sortBy = "rank";
+let cart = JSON.parse(localStorage.getItem("veka_cart") || "[]");
+let pending = null, myOrders = [], offOrders = null, authMode = "in";
+const sel = {};
+
+const sizesOf = p => (Array.isArray(p.sizes) ? p.sizes : Object.values(p.sizes || {})).filter(Boolean);
+const fromPrice = p => Math.min(...sizesOf(p).map(s => +s.price));
+const saveCart = () => localStorage.setItem("veka_cart", JSON.stringify(cart));
+
+/* ---------- products from Firebase ---------- */
+onValue(ref(db, "products"), snap => {
+  const v = snap.val();
+  products = v ? Object.entries(v).map(([id, p]) => ({ id, ...p })).filter(p => p.name && sizesOf(p).length) : DEMO;
+  if (!products.length) products = DEMO;
+  renderShop();
+}, () => { products = DEMO; renderShop(); });
+
+function renderShop(){
+  const sorted = [...products].sort((a, b) => (a.rank ?? 999) - (b.rank ?? 999));
+  const top5 = sorted.slice(0, 5);
+  const pool = user ? sorted : top5;
+  const cats = ["All", ...new Set(pool.map(p => p.category).filter(Boolean))];
+  if (!cats.includes(cat)) cat = "All";
+  $("#chips").innerHTML = cats.map(c => `<button class="chip ${c === cat ? "on" : ""}" data-cat="${esc(c)}">${esc(c)}</button>`).join("");
+  let list = pool.filter(p => (cat === "All" || p.category === cat) && (!term || (p.name + " " + (p.category || "") + " " + (p.desc || "")).toLowerCase().includes(term)));
+  if (sortBy === "low") list.sort((a, b) => fromPrice(a) - fromPrice(b));
+  if (sortBy === "high") list.sort((a, b) => fromPrice(b) - fromPrice(a));
+  if (sortBy === "az") list.sort((a, b) => a.name.localeCompare(b.name));
+  const hidden = !user ? Math.max(0, sorted.length - 5) : 0;
+  $("#gate").hidden = !!user || !hidden;
+  $("#countTxt").textContent = user ? `${pool.length} products` : `Top ${pool.length} products`;
+  const cards = list.map(card).join("");
+  const lock = hidden && !term && cat === "All" ? `<div class="locked"><div><i class="fas fa-lock"></i><h3>+${hidden} more product${hidden > 1 ? "s" : ""}</h3><p>Sign in to see the full catalog and start ordering.</p><button class="btn btn-green" data-act="auth">Sign in to unlock</button></div></div>` : "";
+  $("#products").innerHTML = (cards + lock) || `<div class="empty"><i class="fas fa-magnifying-glass" style="font-size:2rem;margin-bottom:10px"></i><p>No products match your search.</p></div>`;
+}
+
+function card(p){
+  const sz = sizesOf(p), i = Math.min(sel[p.id] ?? 0, sz.length - 1);
+  const out = p.stock !== undefined && p.stock !== null && p.stock !== "" && +p.stock <= 0;
+  return `<article class="card" data-pid="${esc(p.id)}">
+    <div class="card-img">${p.tag ? `<span class="chip-tag">${esc(p.tag)}</span>` : ""}${out ? `<span class="chip-tag out">Sold out</span>` : ""}
+      ${p.img ? `<img src="${esc(p.img)}" alt="${esc(p.name)}" loading="lazy" onerror="this.remove()">` : `<i class="fas fa-leaf"></i>`}</div>
+    <div class="card-body">
+      ${p.category ? `<span class="cat">${esc(p.category)}</span>` : ""}
+      <h3>${esc(p.name)}</h3>
+      <p class="card-desc">${esc(p.desc || "")}</p>
+      <fieldset class="sizes" aria-label="Size">${sz.map((s, k) => `<label><input type="radio" name="s-${esc(p.id)}" value="${k}" ${k === i ? "checked" : ""}><span>${esc(s.label)}</span></label>`).join("")}</fieldset>
+      <div class="price">${naira(sz[i].price)}</div>
+      <button class="btn btn-green" data-act="add" ${out ? "disabled" : ""}><i class="fas fa-cart-plus"></i> ${out ? "Sold out" : "Add to cart"}</button>
+    </div></article>`;
+}
+
+/* ---------- cart ---------- */
+function addToCart(pid){
+  const p = products.find(x => x.id === pid); if (!p) return;
+  const k = sel[pid] ?? 0, s = sizesOf(p)[k];
+  if (!user){ pending = { pid, k }; openAuth("in", "Please sign in to add items to your cart."); return; }
+  const key = pid + "|" + s.label, ex = cart.find(c => c.key === key);
+  if (ex) ex.qty++; else cart.push({ key, pid, name: p.name, size: s.label, price: +s.price, img: p.img || "", qty: 1 });
+  saveCart(); renderCart(); toast(`${p.name} (${s.label}) added to cart`);
+}
+function totals(city = "Ogbomoso"){
+  const sub = cart.reduce((a, c) => a + c.price * c.qty, 0);
+  const fee = !cart.length ? 0 : city === "Ogbomoso" ? (sub >= FREE_OVER ? 0 : 500) : 2500;
+  return { sub, fee, total: sub + fee };
+}
+function renderCart(){
+  $("#cartCount").textContent = cart.reduce((a, c) => a + c.qty, 0);
+  const body = $("#cartBody"), foot = $("#cartFoot");
+  if (!cart.length){
+    body.innerHTML = `<div class="empty" style="padding:60px 0"><i class="fas fa-bag-shopping" style="font-size:2.4rem;margin-bottom:12px"></i><p>Your cart is empty.</p></div>`;
+    foot.innerHTML = `<button class="btn btn-green btn-block" data-act="close">Continue shopping</button>`; return;
+  }
+  body.innerHTML = cart.map(c => `<div class="line-item" data-key="${esc(c.key)}">
+    <div class="th">${c.img ? `<img src="${esc(c.img)}" alt="" onerror="this.remove()">` : `<i class="fas fa-leaf"></i>`}</div>
+    <div><b>${esc(c.name)}</b><small>${esc(c.size)} · ${naira(c.price)}</small>
+      <div class="qty"><button data-act="dec" aria-label="Decrease">−</button><span>${c.qty}</span><button data-act="inc" aria-label="Increase">+</button></div></div>
+    <div style="text-align:right"><b>${naira(c.price * c.qty)}</b><button class="rm" data-act="rm">Remove</button></div></div>`).join("");
+  const t = totals(), left = Math.max(0, FREE_OVER - t.sub);
+  foot.innerHTML = `<div class="bar"><i style="width:${Math.min(100, t.sub / FREE_OVER * 100)}%"></i></div>
+    <p class="free-note">${left ? `Add ${naira(left)} more for free delivery in Ogbomoso` : `You qualify for free delivery in Ogbomoso 🎉`}</p>
+    <div class="row"><span>Subtotal</span><b>${naira(t.sub)}</b></div>
+    <div class="row total"><span>Total</span><span>${naira(t.sub)}</span></div>
+    <button class="btn btn-green btn-block" data-act="checkout">Checkout <i class="fas fa-arrow-right"></i></button>`;
+}
+
+/* ---------- drawers / dialogs ---------- */
+function openDrawer(id){ $("#ov").classList.add("on"); $("#" + id).classList.add("on"); }
+function closeDrawers(){ $("#ov").classList.remove("on"); document.querySelectorAll(".drawer").forEach(d => d.classList.remove("on")); }
+$("#ov").addEventListener("click", closeDrawers);
+document.addEventListener("keydown", e => { if (e.key === "Escape") closeDrawers(); });
+
+function setAuthMode(m){
+  authMode = m;
+  document.querySelectorAll(".tabs button").forEach(b => b.classList.toggle("on", b.dataset.tab === m));
+  $("#nameF").hidden = m !== "up";
+  $("#authGo").textContent = m === "up" ? "Create account" : "Sign in";
+  $("#authTitle").textContent = m === "up" ? "Join VEKA" : "Welcome back";
+  $("#aPass").autocomplete = m === "up" ? "new-password" : "current-password";
+  $("#authErr").textContent = "";
+}
+function openAuth(mode = "in", sub){
+  setAuthMode(mode);
+  $("#authSub").textContent = sub || "Sign in to add items to your cart and place orders.";
+  closeDrawers(); if (!$("#authDlg").open) $("#authDlg").showModal();
+}
+document.querySelectorAll(".tabs button").forEach(b => b.addEventListener("click", () => setAuthMode(b.dataset.tab)));
+$("#authClose").onclick = () => { pending = null; $("#authDlg").close(); };
+
+const AUTH_ERR = {
+  "auth/invalid-email":"That email address doesn't look right.",
+  "auth/invalid-credential":"Wrong email or password.",
+  "auth/user-not-found":"No account found with that email.",
+  "auth/wrong-password":"Wrong email or password.",
+  "auth/email-already-in-use":"An account with this email already exists. Try signing in.",
+  "auth/weak-password":"Password must be at least 6 characters.",
+  "auth/too-many-requests":"Too many attempts. Please wait a moment and try again.",
+  "auth/popup-closed-by-user":"Google sign-in was cancelled.",
+  "auth/network-request-failed":"Network problem. Check your connection.",
+  "auth/operation-not-allowed":"This sign-in method isn't enabled yet in Firebase.",
+  "auth/unauthorized-domain":"This domain isn't authorised in Firebase Auth settings."
+};
+AUTH_ERR["timeout"] = "This is taking too long. Check your internet, and that Email/Password sign-in is enabled in Firebase > Authentication > Sign-in method.";
+AUTH_ERR["auth/operation-not-supported-in-this-environment"] = "Open this page from a web address (Netlify or localhost), not by double-clicking the file.";
+AUTH_ERR["auth/configuration-not-found"] = "Authentication isn't set up yet. In Firebase, open Authentication and click Get started.";
+AUTH_ERR["auth/api-key-not-valid.-please-pass-a-valid-api-key."] = "The Firebase API key is not valid.";
+const authMsg = e => AUTH_ERR[e.code] || ("Sign-in failed (" + (e.code || e.message || "unknown error") + ")");
+const FILE_MSG = "Firebase sign-in doesn't work when the file is opened by double-clicking it. Upload it to Netlify, or run it on localhost (e.g. VS Code Live Server).";
+
+$("#authForm").addEventListener("submit", async e => {
+  e.preventDefault();
+  const email = $("#aEmail").value.trim(), pass = $("#aPass").value, name = $("#aName").value.trim();
+  const err = $("#authErr"), go = $("#authGo"); err.textContent = "";
+  if (!email || pass.length < 6){ err.textContent = "Enter your email and a password of at least 6 characters."; return; }
+  if (authMode === "up" && !name){ err.textContent = "Please enter your name."; return; }
+  if (ON_FILE){ err.textContent = FILE_MSG; return; }
+  go.disabled = true; go.textContent = "Please wait…";
+  try {
+    if (authMode === "up"){
+      const c = await withTimeout(createUserWithEmailAndPassword(auth, email, pass));
+      try { await updateProfile(c.user, { displayName: name }); } catch {}
+      $("#acctLbl").textContent = name.split(" ")[0];
+    } else await withTimeout(signInWithEmailAndPassword(auth, email, pass));
+    $("#authForm").reset();
+  } catch (ex){ err.textContent = authMsg(ex); console.error("Auth error:", ex); }
+  go.disabled = false; go.textContent = authMode === "up" ? "Create account" : "Sign in";
+});
+$("#googleBtn").onclick = async () => {
+  if (ON_FILE){ $("#authErr").textContent = FILE_MSG; return; }
+  try { await signInWithPopup(auth, new GoogleAuthProvider()); } catch (ex){ $("#authErr").textContent = authMsg(ex); console.error("Auth error:", ex); }
+};
+$("#forgot").onclick = async () => {
+  const email = $("#aEmail").value.trim();
+  if (!email){ $("#authErr").textContent = "Type your email above first, then tap Forgot password."; return; }
+  try { await sendPasswordResetEmail(auth, email); $("#authErr").style.color = "var(--ok)"; $("#authErr").textContent = "Reset link sent. Check your inbox."; }
+  catch (ex){ $("#authErr").style.color = ""; $("#authErr").textContent = authMsg(ex); }
+};
+
+onAuthStateChanged(auth, u => {
+  user = u;
+  $("#acctLbl").textContent = u ? (u.displayName || u.email.split("@")[0]).split(" ")[0] : "Sign in";
+  $("#who").textContent = u ? (u.displayName ? u.displayName + " · " : "") + u.email : "";
+  if (offOrders){ offOrders(); offOrders = null; }
+  myOrders = []; renderOrders();
+  if (u){
+    if ($("#authDlg").open) $("#authDlg").close();
+    offOrders = onValue(ref(db, "orders/" + u.uid), s => {
+      const v = s.val() || {};
+      myOrders = Object.entries(v).map(([id, o]) => ({ id, ...o })).sort((a, b) => (b.createdAt || 0) - (a.createdAt || 0));
+      renderOrders();
+    }, () => {});
+    if (pending){ const { pid, k } = pending; pending = null; sel[pid] = k; addToCart(pid); openDrawer("cartD"); }
+    toast("Welcome, " + (u.displayName || u.email.split("@")[0]) + "!");
+  }
+  renderShop(); renderCart();
+});
+
+/* ---------- orders ---------- */
+function renderOrders(){
+  const b = $("#ordBody");
+  if (!user){ b.innerHTML = `<div class="empty"><p>Sign in to see your orders.</p></div>`; return; }
+  if (!myOrders.length){ b.innerHTML = `<div class="empty" style="padding:60px 0"><i class="fas fa-box-open" style="font-size:2.4rem;margin-bottom:12px"></i><p>No orders yet.</p></div>`; return; }
+  b.innerHTML = myOrders.map(o => `<div class="order">
+    <div class="top"><b>${esc(o.code)}</b><span class="status ${esc(o.status)}">${esc(o.status)}</span></div>
+    <small style="color:var(--muted)">${o.createdAt ? new Date(o.createdAt).toLocaleString("en-NG", { dateStyle: "medium", timeStyle: "short" }) : ""}</small>
+    <ul>${(o.items || []).map(i => `<li>${esc(i.qty)} × ${esc(i.name)} (${esc(i.size)})</li>`).join("")}</ul>
+    <div class="row" style="margin:0"><span>${esc(o.payment)}</span><b>${naira(o.total)}</b></div></div>`).join("");
+}
+
+function openCheckout(){
+  if (!user){ openAuth("in", "Please sign in to checkout."); return; }
+  if (!cart.length) return;
+  closeDrawers();
+  $("#cName").value ||= user.displayName || "";
+  $("#cPhone").value ||= localStorage.getItem("veka_phone") || "";
+  sumCheckout(); $("#coErr").textContent = ""; $("#coDlg").showModal();
+}
+function sumCheckout(){
+  const t = totals($("#cCity").value);
+  $("#coSum").innerHTML = `<div class="row"><span>Subtotal</span><span>${naira(t.sub)}</span></div>
+    <div class="row"><span>Delivery</span><span>${t.fee ? naira(t.fee) : "Free"}</span></div>
+    <div class="row total" style="margin:6px 0 0"><span>Total</span><span>${naira(t.total)}</span></div>`;
+}
+$("#cCity").addEventListener("change", sumCheckout);
+$("#coCancel").onclick = () => { $("#coDlg").close(); openDrawer("cartD"); };
+$("#coForm").addEventListener("submit", async e => {
+  e.preventDefault();
+  const err = $("#coErr"), go = $("#coGo"); err.textContent = "";
+  const name = $("#cName").value.trim(), phone = $("#cPhone").value.trim(), addr = $("#cAddr").value.trim();
+  if (!name || phone.replace(/\D/g, "").length < 10 || !addr){ err.textContent = "Please fill in your name, a valid phone number and address."; return; }
+  const city = $("#cCity").value, t = totals(city);
+  const code = "VK-" + Math.random().toString(36).slice(2, 8).toUpperCase();
+  go.disabled = true; go.textContent = "Placing order…";
+  try {
+    const r = push(ref(db, "orders/" + user.uid));
+    await set(r, {
+      code, uid: user.uid, email: user.email,
+      customer: { name, phone, address: addr, city },
+      items: cart.map(c => ({ pid: c.pid, name: c.name, size: c.size, price: c.price, qty: c.qty })),
+      subtotal: t.sub, delivery: t.fee, total: t.total,
+      payment: document.querySelector('input[name="pay"]:checked').value,
+      status: "pending", createdAt: serverTimestamp()
+    });
+    localStorage.setItem("veka_phone", phone);
+    cart = []; saveCart(); renderCart();
+    $("#coDlg").close(); $("#okCode").textContent = code; $("#okDlg").showModal();
+  } catch (ex){
+    err.textContent = ex.code === "PERMISSION_DENIED" || /permission/i.test(ex.message) ? "The database rules are blocking this order. Publish the rules from the setup notes." : "Could not place order. Please try again.";
+  }
+  go.disabled = false; go.textContent = "Place order";
+});
+$("#okClose").onclick = () => $("#okDlg").close();
+$("#okOrders").onclick = () => { $("#okDlg").close(); openDrawer("ordD"); };
+
+/* ---------- events ---------- */
+document.addEventListener("click", e => {
+  const m = $("#acctMenu");
+  if (!e.target.closest(".acct")) m.classList.remove("open");
+  const ch = e.target.closest("[data-cat]"); if (ch){ cat = ch.dataset.cat; renderShop(); return; }
+  const b = e.target.closest("[data-act]"); if (!b) return;
+  const act = b.dataset.act;
+  if (act === "acct"){ user ? m.classList.toggle("open") : openAuth("in"); }
+  else if (act === "auth") openAuth("up", "Create a free account to unlock the full catalog and order.");
+  else if (act === "cart") openDrawer("cartD");
+  else if (act === "orders"){ m.classList.remove("open"); openDrawer("ordD"); }
+  else if (act === "logout"){ m.classList.remove("open"); cart = []; saveCart(); renderCart(); signOut(auth); toast("Signed out"); }
+  else if (act === "close") closeDrawers();
+  else if (act === "checkout") openCheckout();
+  else if (act === "add") addToCart(b.closest(".card").dataset.pid);
+  else { const li = b.closest(".line-item"), c = cart.find(x => x.key === li.dataset.key); if (!c) return;
+    if (act === "inc") c.qty++; if (act === "dec") c.qty--; if (act === "rm" || c.qty < 1) cart = cart.filter(x => x !== c);
+    saveCart(); renderCart(); }
+});
+$("#products").addEventListener("change", e => {
+  const c = e.target.closest(".card"); if (!c) return;
+  const p = products.find(x => x.id === c.dataset.pid), k = +e.target.value;
+  sel[p.id] = k; c.querySelector(".price").textContent = naira(sizesOf(p)[k].price);
+});
+$("#q").addEventListener("input", e => { term = e.target.value.trim().toLowerCase(); renderShop(); });
+$("#sort").addEventListener("change", e => { sortBy = e.target.value; renderShop(); });
+
+$("#news-form").addEventListener("submit", async e => {
+  e.preventDefault();
+  const email = e.target.querySelector("input").value.trim(), msg = $("#news-msg");
+  try { await set(push(ref(db, "subscribers")), { email, createdAt: serverTimestamp() }); msg.textContent = "Thank you for subscribing!"; e.target.reset(); }
+  catch { msg.textContent = "Could not subscribe right now. Please try later."; }
+});
+
+renderCart(); renderOrders();
+</script>
+</body>
+</html>
